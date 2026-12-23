@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jainsharwan102-web.github.io/task-pro-official-web/sitemap.xml
