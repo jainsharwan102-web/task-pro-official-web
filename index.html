@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101916">
+  <title>Task Pro — Make room for what matters</title>
+  <meta name="description" content="Meet Task Pro, a focused to-do list app that helps you organize your day, keep track of priorities, and make steady progress.">
+  <meta name="keywords" content="Task Pro, to-do list, task manager, productivity app, daily planner, Android app">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Task Pro — Make room for what matters">
+  <meta property="og:description" content="A calmer, clearer way to plan your day and make progress on the things that matter.">
+  <meta property="og:image" content="assets/task-pro-social.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Task Pro — Make room for what matters">
+  <meta name="twitter:description" content="A calmer, clearer way to plan your day and make progress on the things that matter.">
+  <meta name="twitter:image" content="assets/task-pro-social.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Task Pro home">
+        <img src="assets/task-pro-mark.svg" width="38" height="38" alt="">
+        <span>Task<span class="brand-accent">Pro</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Preview</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-download" href="apk/task-pro.apk" download>Get the app <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A little more focus. A lot more done.</p>
+          <h1>Make room for <span>what matters.</span></h1>
+          <p class="hero-description">Your day has a lot going on. Task Pro gives your plans a clear place to land, so you can focus on the next thing—not everything at once.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="apk/task-pro.apk" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+              Download Task Pro APK
+            </a>
+            <a class="button button-primary" href="windows/Task Pro Setup 1.0.0.exe" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+              Download for Windows
+            </a>
+            <a class="text-link" href="#features">Explore the features <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="download-note"><span class="status-dot"></span> Android app <span class="note-divider">·</span> APK download</p>
+        </div>
+
+        <div class="hero-art" aria-label="Illustration of the Task Pro daily task list">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="floating-note note-top"><span class="note-check">✓</span><span><strong>One thing at a time</strong><small>You've got this.</small></span></div>
+          <div class="app-preview">
+            <div class="preview-top">
+              <div><span class="preview-greeting">MONDAY, OCTOBER 21</span><h2>My to-dos<span class="preview-spark">✳</span></h2></div>
+              <div class="avatar">J</div>
+            </div>
+            <div class="preview-progress"><span>TODAY'S TASKS</span><strong>3 of 5 done</strong><div class="progress-track"><span></span></div></div>
+            <div class="preview-label">YOUR LIST</div>
+            <div class="task-row"><span class="task-check checked">✓</span><span class="task-copy done">Review project notes<small>Work · 9:00 AM</small></span><span class="task-time">9:00</span></div>
+            <div class="task-row"><span class="task-check checked">✓</span><span class="task-copy done">Send the follow-up<small>Work · 10:30 AM</small></span><span class="task-time">10:30</span></div>
+            <div class="task-row active-task"><span class="task-check"></span><span class="task-copy">Plan the week ahead<small>Personal · 11:00 AM</small></span><span class="task-time">11:00</span></div>
+            <div class="task-row"><span class="task-check"></span><span class="task-copy">Pick up a few groceries<small>Personal · 5:30 PM</small></span><span class="task-time">5:30</span></div>
+            <div class="preview-add"><span>＋</span> Add a task</div>
+          </div>
+          <div class="floating-note note-bottom"><span class="note-sun">✦</span><span><strong>Small wins add up</strong><small>Keep your momentum.</small></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>PLAN WITH INTENTION</span><span class="hero-bottom-line"></span><span>MOVE AT YOUR PACE</span></div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="container intro-inner">
+        <p class="section-kicker">LESS CHAOS. MORE CLARITY.</p>
+        <h2>Good days don't happen<br class="desktop-break"> by accident.</h2>
+        <p>They start with a plan that feels manageable. Task Pro helps you gather your to-dos, see what deserves your attention, and take the day one step at a time.</p>
+      </div>
+    </section>
+
+    <section class="features section-pad" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">MADE FOR YOUR EVERYDAY</p><h2>A clearer way to<br>get things done.</h2></div>
+          <p>Keep your plans simple, your priorities visible, and your attention on the task in front of you.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-card-large">
+            <div class="feature-icon icon-lime"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h8"/><circle cx="3" cy="5" r=".7"/><circle cx="3" cy="12" r=".7"/><circle cx="3" cy="19" r=".7"/></svg></div>
+            <span class="feature-index">01</span>
+            <h3>Bring it all together</h3>
+            <p>Get tasks out of your head and into one tidy list. Add the details that help you remember what comes next.</p>
+            <div class="mini-list" aria-hidden="true"><span><i class="mini-check done-check">✓</i> Check in with the team</span><span><i class="mini-check"></i> Finish the first draft</span><span><i class="mini-check"></i> Make time for a walk</span></div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-peach"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8.5"/></svg></div>
+            <span class="feature-index">02</span>
+            <h3>Find your focus</h3>
+            <p>See what matters today and give your attention to one doable next step.</p>
+            <div class="focus-graphic" aria-hidden="true"><span class="focus-ring ring-outer"></span><span class="focus-ring ring-middle"></span><span class="focus-ring ring-inner">1</span></div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-lilac"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 10h17M8 14h2m4 0h2m-8 3h2"/></svg></div>
+            <span class="feature-index">03</span>
+            <h3>Make progress visible</h3>
+            <p>Celebrate the little completions. A finished task is a step forward, and it deserves to feel that way.</p>
+            <div class="completion-graphic" aria-hidden="true"><div class="completion-bar"><span style="height:34%"></span><span style="height:52%"></span><span style="height:44%"></span><span style="height:74%"></span><span style="height:62%"></span><span style="height:92%"></span><span style="height:80%"></span></div><div class="completion-labels"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="screenshots section-pad" id="screenshots">
+      <div class="container">
+        <div class="section-heading screenshots-heading">
+          <div><p class="section-kicker">A SNEAK PEEK</p><h2>Thoughtful by design.</h2></div>
+          <p>A calm, clean workspace for your plans. These illustrative previews show the Task Pro experience.</p>
+        </div>
+        <div class="screens-grid">
+          <article class="screen-card screen-green">
+            <div class="screen-heading"><span>YOUR DAY, IN VIEW</span><span class="screen-number">01 / 03</span></div>
+            <div class="screen-mock mock-today"><span class="mock-date">TUESDAY, 9:41 AM</span><h3>My to-dos<span class="mock-emoji">✳</span></h3><p class="mock-subtitle">Your list, ready when you are.</p><div class="mock-task"><i class="mock-check checked">✓</i><span>Make a little progress<small>Today · Personal</small></span></div><div class="mock-task"><i class="mock-check"></i><span>Review this week's plan<small>Today · 10:30 AM</small></span></div><div class="mock-task"><i class="mock-check"></i><span>Take a proper lunch break<small>Today · 12:00 PM</small></span></div><div class="mock-bottom"><span>My tasks</span><span>My lists</span><span>Settings</span></div></div>
+            <h3 class="screen-caption">Your day, at a glance.</h3>
+          </article>
+          <article class="screen-card screen-violet">
+            <div class="screen-heading"><span>KEEP THE MOMENTUM</span><span class="screen-number">02 / 03</span></div>
+            <div class="screen-mock mock-lists"><span class="mock-date">YOUR SPACE</span><h3>My lists</h3><p class="mock-subtitle">Everything has its place.</p><div class="list-tile"><i class="list-tile-icon tile-work">▤</i><span>Work<small>4 tasks</small></span><b>›</b></div><div class="list-tile"><i class="list-tile-icon tile-life">✳</i><span>Life admin<small>3 tasks</small></span><b>›</b></div><div class="list-tile"><i class="list-tile-icon tile-ideas">✦</i><span>Ideas to explore<small>2 tasks</small></span><b>›</b></div><div class="new-list">＋ &nbsp; Create a list</div></div>
+            <h3 class="screen-caption">A place for every plan.</h3>
+          </article>
+          <article class="screen-card screen-amber">
+            <div class="screen-heading"><span>NOTICE YOUR PROGRESS</span><span class="screen-number">03 / 03</span></div>
+            <div class="screen-mock mock-progress"><span class="mock-date">YOUR WEEK</span><h3>Look at you go.</h3><p class="mock-subtitle">Every small step counts.</p><div class="week-stat"><strong>12</strong><span>tasks completed<br>this week</span><span class="stat-spark">✳</span></div><div class="week-bars"><i style="height:32%"></i><i style="height:60%"></i><i style="height:45%"></i><i style="height:86%"></i><i style="height:54%"></i><i style="height:72%"></i><i style="height:38%"></i></div><div class="week-days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div class="week-quote">“Progress, not perfection.”</div></div>
+            <h3 class="screen-caption">Celebrate the small wins.</h3>
+          </article>
+        </div>
+        <p class="preview-disclaimer">Illustrative previews — replace with real app screenshots when available.</p>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-mark"><img src="assets/task-pro-mark.svg" alt="" width="68" height="68"><span>MAKE SPACE<br>TO MAKE PROGRESS</span></div>
+        <div class="about-copy"><p class="section-kicker">A TOOL THAT GETS OUT OF THE WAY</p><h2>Productivity should feel personal.</h2><p>Task Pro is a to-do list app built around a simple idea: getting things done should feel clearer, not more complicated. It gives your plans a home and helps you keep moving—one task, one day, one small win at a time.</p><p>No big promises. Just a little more structure for the life you're already living.</p><a class="text-link dark-link" href="#contact">Get to know Task Pro <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </section>
+
+    <section class="download-section">
+      <div class="container download-inner">
+        <div><p class="section-kicker">YOUR NEXT STEP STARTS HERE</p><h2>Ready to make today<br>feel a little lighter?</h2><p>Download Task Pro and give your to-dos a place of their own.</p></div>
+        <a class="button button-dark" href="apk/task-pro.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>Download Task Pro APK <span aria-hidden="true">↗</span></a>
+        <div class="download-orb" aria-hidden="true">✓</div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-inner">
+        <div><p class="section-kicker">SAY HELLO</p><h2>We're here to help.</h2><p>Questions, feedback, or a small win to share? Get in touch with the Task Pro team.</p></div>
+        <div class="contact-card"><span class="contact-icon">✉</span><div><strong>Contact Task Pro</strong><p>Support contact details haven't been provided yet. Add your preferred support email here before publishing.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><img src="assets/task-pro-mark.svg" width="32" height="32" alt=""><span>Task<span class="brand-accent">Pro</span></span></a>
+      <p>Make room for what matters.</p>
+      <span class="copyright">© <span id="current-year">2026</span> Task Pro</span>
+    </div>
+  </footer>
+</body>
+</html>
